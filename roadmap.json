@@ -42,6 +42,12 @@
       "items": [
         {
           "tag": "neu",
+          "version": "v3.8.1",
+          "title": "Echte Geräusche",
+          "desc": "Alle Geräusche als echte Aufnahmen (CC0), Türen mit echten Klängen, Garage ohne Halle-C-Kästen, Halle Nord aufgeräumt."
+        },
+        {
+          "tag": "neu",
           "version": "v3.8.0",
           "title": "Halle Nord & Sicherheit",
           "desc": "Halle Nord komplett neu mit Technikecke, Diesel-Bedienfeld und Leben drumherum. Verschlüsselte Spieldateien, Nutzungsbedingungen, Dateiprüfung und Beta-Kanal im Launcher."
