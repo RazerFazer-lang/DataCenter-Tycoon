@@ -42,6 +42,12 @@
       "items": [
         {
           "tag": "neu",
+          "version": "v3.8.2",
+          "title": "Aufgeräumter Launcher",
+          "desc": "Launcher aufgeräumt: schlanke Startseite, Roadmap nach Versionen, Updates und Einstellungen neu sortiert."
+        },
+        {
+          "tag": "neu",
           "version": "v3.8.1",
           "title": "Echte Geräusche",
           "desc": "Alle Geräusche als echte Aufnahmen (CC0), Türen mit echten Klängen, Garage ohne Halle-C-Kästen, Halle Nord aufgeräumt."
