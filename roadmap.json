@@ -42,6 +42,12 @@
       "items": [
         {
           "tag": "neu",
+          "version": "v3.9.1",
+          "title": "Frei platzieren & Vorspulen",
+          "desc": "Frei platzieren mit [X], gemeinsamer Warenkorb im Co-op und Vorspulen bis zur Lieferung per Abstimmung."
+        },
+        {
+          "tag": "neu",
           "version": "v3.9.0",
           "title": "Neuer ServiceDesk",
           "desc": "ServiceDesk neu: Ticket-Liste mit Verlauf, Textbausteine, Sterne, Stammkunden, neue Ticket-Arten, Anrufliste und Support-Agenten."
