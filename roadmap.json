@@ -1,0 +1,202 @@
+{
+  "updated": "2026-11-28",
+  "columns": [
+    {
+      "id": "planned",
+      "title": "Geplant",
+      "items": [
+        {
+          "tag": "neu",
+          "version": "v3.7",
+          "title": "Geführter Einstieg",
+          "desc": "Die ersten Schritte vom Karton bis zum ersten zahlenden Kunden, mit Hinweisen direkt im Spiel statt im Handbuch."
+        },
+        {
+          "tag": "gameplay",
+          "version": "v3.7",
+          "title": "Mehr Abgänge am Start-Kasten",
+          "desc": "Der Start-Kasten in der Garage lässt sich ausbauen, damit mehr Stromkreise möglich sind."
+        },
+        {
+          "tag": "verbesserung",
+          "version": "v3.7",
+          "title": "Barrierefreiheit & Audio",
+          "desc": "Farbenblind-Modus, Kopfwippen abschaltbar, getrennte Lautstärken und Untertitel für Warntöne."
+        },
+        {
+          "tag": "infrastruktur",
+          "version": "v4.0",
+          "title": "Halle D, Wasserkühlung & Glasfaser",
+          "desc": "Mehrstöckige Halle D, flüssigkeitsgekühlte Kreisläufe und ein Glasfaser-Backbone zwischen den Hallen."
+        }
+      ]
+    },
+    {
+      "id": "in_progress",
+      "title": "In Arbeit",
+      "items": []
+    },
+    {
+      "id": "done",
+      "title": "Fertig",
+      "items": [
+        {
+          "tag": "neu",
+          "version": "v3.7.0",
+          "title": "Neue Figuren",
+          "desc": "Figuren überarbeitet: Hände, Proportionen, Kleidung, Haare, Detailstufen. Echte Vogel- und Rolltor-Geräusche."
+        },
+        {
+          "tag": "neu",
+          "version": "v3.6.3",
+          "title": "Kaffee, Katze und Licht",
+          "desc": "Kaffeevollautomat zum Benutzen, Katze streicheln, Außenbeleuchtung als Ausbau, echte Geräusche, aufgeräumte Garage."
+        },
+        {
+          "tag": "neu",
+          "version": "v3.6.2",
+          "title": "Changelog im Hauptmenü",
+          "desc": "Changelog als eigener Reiter im Hauptmenü, echte Aufnahmen für das Schreiben mit dem Stift."
+        },
+        {
+          "tag": "neu",
+          "version": "v3.6.1",
+          "title": "Lieferschein mit Unterschrift",
+          "desc": "Lieferschein auf dem Klemmbrett, Unterschrift mit Stift und Schreibgeräusch, der Fahrer wartet beim Unterschreiben."
+        },
+        {
+          "tag": "neu",
+          "version": "v3.6.0",
+          "title": "Gameplay & Wirtschaft",
+          "desc": "Diesel-Notstrom, Strompreis über den Tag, Investoren und Bilanz, SLA-Stufen, Firewall, neues Personal, Fernwärme, Zertifikate, Schwierigkeitsgrade und freundlichere Gesichter."
+        },
+        {
+          "tag": "neu",
+          "version": "v3.5.0",
+          "title": "Launcher & Veröffentlichung",
+          "desc": "Kleine Updates statt kompletter Download, Absturzbericht mit einem Klick, Neuigkeiten nach dem Update im Spiel und 19 Erfolge."
+        },
+        {
+          "tag": "neu",
+          "version": "v3.4.0",
+          "title": "Code & Technik",
+          "desc": "Spielstände mit Versionsnummer und je einer Umstellung pro Version, aufgeteilte Spiellogik, feste Datenklassen, 12 MB weniger alte Modelle, Blender-Modelle mit einem Befehl."
+        },
+        {
+          "tag": "neu",
+          "version": "v3.3.0",
+          "title": "Co-op & Netzwerk",
+          "desc": "Server-Liste mit Live-Status ohne Internetdienst, automatisches Wiederverbinden, Host-Wechsel, Baurechte nach Freigabe, flüssigere Mitspieler und neue Serverbefehle."
+        },
+        {
+          "tag": "neu",
+          "version": "v3.2.1",
+          "title": "Stabilität & Fehler",
+          "desc": "Klare Meldungen bei falschem Programmstand und fehlenden Ports, keine falschen „manipuliert“-Spielstände, Techniker laufen sichtbar in Halle Nord, liegengebliebene Aufträge im Personal-Fenster."
+        },
+        {
+          "tag": "neu",
+          "version": "v3.2",
+          "title": "Performance-Paket",
+          "desc": "Mehr FPS ohne Grafikverlust, kein Ruckler beim ersten Rundgang, schnellerer Simulationstakt, weniger Netzverkehr und ein kleinerer Download."
+        },
+        {
+          "tag": "neu",
+          "version": "v3.1",
+          "title": "Steckleisten mit Ein- und Ausgang",
+          "desc": "Strom- und LAN-Leisten mit Seitenbuchsen für Ketten, direktes Zusammenstecken, Last je Leiste und Kette sowie A+B-Einspeisung für Racks."
+        },
+        {
+          "tag": "neu",
+          "version": "v3.0.1",
+          "title": "Mehr FPS, Drehen mit R & Server-Admin",
+          "desc": "Deutlich mehr FPS bei gleichem Bild, [R] dreht überall, Techniker meiden Wände und dedizierte Server haben eine Admin-Anmeldung."
+        },
+        {
+          "tag": "neu",
+          "version": "v3.0",
+          "title": "Eigene Figuren, Leben draußen & neue Bauteile",
+          "desc": "Eigene Figuren mit Editor, Spind und Gesten-Rad, begehbares Grundstück mit Dach, Garten, Tieren und vier Jahreszeiten sowie 185 neue Bauteil-Modelle mit Effekten und 3D-Ansicht."
+        },
+        {
+          "tag": "neu",
+          "version": "v2.9",
+          "title": "Lagerregale, Einrichtung mit Funktion & neue Lieferung",
+          "desc": "Drei Regalgrößen mit echten Maßen, zehn Einrichtungsstücke mit Nutzen, zweite Werkbank, Kamera-App, nächtliche Diebe und drei neue Lieferfahrzeuge mit Sackkarre, Hubwagen und Stapler."
+        },
+        {
+          "tag": "neu",
+          "version": "v2.8",
+          "title": "Konkurrenz, Verion OS, Postfach & neuer Arbeitsplatz",
+          "desc": "Fünf Konkurrenzfirmen mit Marktanteilen, Preise, Werbung und Abwerben, neue PC-Oberfläche mit Fenstern, E-Mail-Postfach mit Betrugsmails, echte Rechnungsfolgen und ein Schreibtisch mit zwei Monitoren."
+        },
+        {
+          "tag": "neu",
+          "version": "v2.7",
+          "title": "Neue Kartons, Leisten 2.0, Rack-Start & Notstrom",
+          "desc": "8 Kartonmodelle mit Auspack-Animation und Altpapier-Container, Leisten mit Schalter, Anzeige und Überlastschutz für Boden und Wand, gestaffelter Rack-Start und 3 USV-Größen mit echter Kapazität."
+        },
+        {
+          "tag": "neu",
+          "version": "v2.6",
+          "title": "Admin-Menü, Profi-Kühlung, echte Leisten & eigene Marken",
+          "desc": "Abgesichertes Admin-Menü, 4 Profi-Kühlgeräte, stromlose Einschübe mit Hochfahren, ein Steckplatz am Stromkasten, neuer Feuerlöscher, 10 Firmenstufen und Verion OS."
+        },
+        {
+          "tag": "neu",
+          "version": "v2.5",
+          "title": "Werkbank-Overhaul, Bauqualität, Profi-Werkzeug & Techniker",
+          "desc": "Montage und Reparatur mit der Maus direkt an der 3D-Werkbank, Diagnose per POST-Code und Multimeter, echte Ersatzteile, Bauqualität 0–100 % sowie Techniker für Tag- und Nachtschicht."
+        },
+        {
+          "tag": "neu",
+          "version": "v2.4",
+          "title": "Volumetrische Wolken, Einzel-Ports, Strom-/LAN-Leisten & Lieferfenster",
+          "desc": "Raymarched 3D-Wolken, gezielte Einzel-Port-Steuerung an Router/Sicherungskasten, frei platzierbare 6-fach Stromleiste & 8-Port LAN-Leiste (Blender 5.2), Lieferkosten + feste Lieferzeiten, serverseitiges Garagentor & Rückwärtslogistik."
+        },
+        {
+          "tag": "neu",
+          "version": "v2.3",
+          "title": "High-Poly Hallen-Overhaul, Halle Nord Campus & Live-Bautrupp",
+          "desc": "25 neue 2K-ORM-PBR Blender-5.2-Modelle, Großstandort Halle Nord (240 m²), 6 Gebäude-Upgrades mit Live-Bautrupp, 6 Shop-Dekos, 4K-NPCs & Realismus-Audio."
+        },
+        {
+          "tag": "neu",
+          "version": "v2.2",
+          "title": "Außenwelt 2.0, Wetter, Karriere, Gebrauchtmarkt & Co-op Pings",
+          "desc": "360°-Gewerbegebiet mit Verkehr & Nachbarhallen, Regen/Gewitter/Hitzewelle, 5 Karriere-Meilensteine, Gebrauchtmarkt (B-Ware), Kalt-/Warmgang-Airflow, Firmen-Whiteboard, 3D-Pings, Team-Aufträge & Emotes."
+        },
+        {
+          "tag": "3d",
+          "version": "v2.2",
+          "title": "Geriggte Ego-Arme, Verion-Digital Branding & Echt-Audio",
+          "desc": "38-Bone-Ego-Arme mit 5 Animationen, KI-freies Verion-Digital Studio-Intro & Blender-3D-Key-Art, CC0-Beton-Schritte und flüssiger 5s-Feuerlöscher-Sound."
+        },
+        {
+          "tag": "neu",
+          "version": "v2.1",
+          "title": "3-Stufen-Lieferflotte, 6er-Mengen-Kisten & AAA-Handling",
+          "desc": "7,5t-Kastenwagen (2 Mitarbeiter + Rampe), 18t-Schwerlast-LKW (3 Logistiker + Ladebordwand), 6er-Mengen-Kisten, 16-Plätze-Lieferlimit, Pro-Reparatur-Kits, AAA-3D-Hände & Hologramm-Platzierung."
+        },
+        {
+          "tag": "launcher",
+          "version": "v2.2",
+          "title": "Launcher v2.2: Verion-Digital Design, Reparatur, Roadmap & Auto-Updater",
+          "desc": "Neues KI-freies Blender-3D-Key-Art & Vektor-Icon, 1-Klick-Self-Updater, Spiel-Reparatur, Auto-Backups, Skin-Manager & Diagnose-ZIP."
+        },
+        {
+          "tag": "neu",
+          "version": "v2.0",
+          "title": "Werkbank-, Reparatur- & Zusammenbau-Overhaul",
+          "desc": "Teleskop-Rackschächte, IT-Werkbank mit RAM-Clips & Kühler-Demontage, 8 kaputte Hardware-Modelle und funktionelles 9-Fach-Lagerregal."
+        },
+        {
+          "tag": "3d",
+          "version": "v2.0",
+          "title": "Realistische Charaktere, 3D-Skin-Editor & Cloud-Express-Van",
+          "desc": "Skeleton3D-Charaktere für Spieler & Lieferfahrer, 360°-Skin-Editor im Hauptmenü und neuer 2K-PBR Lieferwagen."
+        }
+      ]
+    }
+  ]
+}
