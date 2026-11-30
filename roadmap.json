@@ -7,19 +7,19 @@
       "items": [
         {
           "tag": "neu",
-          "version": "v3.9",
+          "version": "v3.10",
           "title": "Geführter Einstieg",
           "desc": "Die ersten Schritte vom Karton bis zum ersten zahlenden Kunden, mit Hinweisen direkt im Spiel statt im Handbuch."
         },
         {
           "tag": "gameplay",
-          "version": "v3.9",
+          "version": "v3.10",
           "title": "Mehr Abgänge am Start-Kasten",
           "desc": "Der Start-Kasten in der Garage lässt sich ausbauen, damit mehr Stromkreise möglich sind."
         },
         {
           "tag": "verbesserung",
-          "version": "v3.9",
+          "version": "v3.10",
           "title": "Barrierefreiheit & Audio",
           "desc": "Farbenblind-Modus, Kopfwippen abschaltbar, getrennte Lautstärken und Untertitel für Warntöne."
         },
@@ -40,6 +40,12 @@
       "id": "done",
       "title": "Fertig",
       "items": [
+        {
+          "tag": "neu",
+          "version": "v3.9.0",
+          "title": "Neuer ServiceDesk",
+          "desc": "ServiceDesk neu: Ticket-Liste mit Verlauf, Textbausteine, Sterne, Stammkunden, neue Ticket-Arten, Anrufliste und Support-Agenten."
+        },
         {
           "tag": "neu",
           "version": "v3.8.2",
