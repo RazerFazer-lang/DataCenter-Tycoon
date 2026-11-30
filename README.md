@@ -5,10 +5,12 @@ Ein Spiel von **Vexom Studio**.
 
 ## Herunterladen
 
-Die aktuelle Version gibt es unter **[Releases](../../releases/latest)**:
+Die aktuelle Version gibt es unter **[Releases](../../releases/latest)**. Lade dort den **Launcher** herunter:
+`DataCenterLauncher-…-win64.zip` entpacken und `DataCenterLauncher.exe` starten. Der Launcher installiert das Spiel
+und hält es aktuell.
 
-- `DataCenterLauncher-…-win64.zip`: Launcher. Er installiert das Spiel und hält es aktuell (empfohlen).
-- `DataCenterTycoon-…-win64.zip`: das Spiel ohne Launcher.
+**Die Spieldateien sind verschlüsselt** (`DataCenterTycoon-…-win64.dctpack`). Zum Installieren fragt der Launcher
+einmal nach dem **Spiel-Passwort**, das du von Vexom Studio bekommst, z. B. auf unserem Discord.
 
 Benötigt Windows 10 oder 11 (64 Bit).
 
@@ -25,5 +27,5 @@ Siehe [LICENSE](LICENSE).
 ---
 
 *English:* From a single rack in a garage to your own datacenter, solo or in co-op with up to 4 friends.
-Downloads are under [Releases](../../releases/latest). This repository only hosts the published builds, the source code is not public.
-All rights reserved, see [LICENSE](LICENSE).
+Download the launcher under [Releases](../../releases/latest). The game files are encrypted. The launcher asks once for
+the game password you get from Vexom Studio. The source code is not public. All rights reserved, see [LICENSE](LICENSE).
