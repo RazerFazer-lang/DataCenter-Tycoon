@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "columns": [
     {
       "id": "planned",
@@ -7,19 +7,19 @@
       "items": [
         {
           "tag": "neu",
-          "version": "v3.7",
+          "version": "v3.9",
           "title": "Geführter Einstieg",
           "desc": "Die ersten Schritte vom Karton bis zum ersten zahlenden Kunden, mit Hinweisen direkt im Spiel statt im Handbuch."
         },
         {
           "tag": "gameplay",
-          "version": "v3.7",
+          "version": "v3.9",
           "title": "Mehr Abgänge am Start-Kasten",
           "desc": "Der Start-Kasten in der Garage lässt sich ausbauen, damit mehr Stromkreise möglich sind."
         },
         {
           "tag": "verbesserung",
-          "version": "v3.7",
+          "version": "v3.9",
           "title": "Barrierefreiheit & Audio",
           "desc": "Farbenblind-Modus, Kopfwippen abschaltbar, getrennte Lautstärken und Untertitel für Warntöne."
         },
@@ -40,6 +40,12 @@
       "id": "done",
       "title": "Fertig",
       "items": [
+        {
+          "tag": "neu",
+          "version": "v3.8.0",
+          "title": "Halle Nord & Sicherheit",
+          "desc": "Halle Nord komplett neu mit Technikecke, Diesel-Bedienfeld und Leben drumherum. Verschlüsselte Spieldateien, Nutzungsbedingungen, Dateiprüfung und Beta-Kanal im Launcher."
+        },
         {
           "tag": "neu",
           "version": "v3.7.0",
