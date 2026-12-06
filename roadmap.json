@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "columns": [
     {
       "id": "planned",
@@ -7,19 +7,19 @@
       "items": [
         {
           "tag": "neu",
-          "version": "v3.10",
+          "version": "v3.11",
           "title": "Geführter Einstieg",
           "desc": "Die ersten Schritte vom Karton bis zum ersten zahlenden Kunden, mit Hinweisen direkt im Spiel statt im Handbuch."
         },
         {
           "tag": "gameplay",
-          "version": "v3.10",
+          "version": "v3.11",
           "title": "Mehr Abgänge am Start-Kasten",
           "desc": "Der Start-Kasten in der Garage lässt sich ausbauen, damit mehr Stromkreise möglich sind."
         },
         {
           "tag": "verbesserung",
-          "version": "v3.10",
+          "version": "v3.11",
           "title": "Barrierefreiheit & Audio",
           "desc": "Farbenblind-Modus, Kopfwippen abschaltbar, getrennte Lautstärken und Untertitel für Warntöne."
         },
@@ -40,6 +40,12 @@
       "id": "done",
       "title": "Fertig",
       "items": [
+        {
+          "tag": "neu",
+          "version": "v3.10.0",
+          "title": "PC-Shop & Nachthimmel",
+          "desc": "Eigener PC-Shop in der Innenstadt mit Werkbank, Kasse, Keller, Tresor und Arcade, dazu ein neuer Nachthimmel mit Mond, Polarlicht und Teleskop."
+        },
         {
           "tag": "neu",
           "version": "v3.9.1",
