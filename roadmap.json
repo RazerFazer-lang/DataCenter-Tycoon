@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "columns": [
     {
       "id": "planned",
@@ -40,6 +40,12 @@
       "id": "done",
       "title": "Fertig",
       "items": [
+        {
+          "tag": "neu",
+          "version": "v3.11.0",
+          "title": "Stadt Bayhaven & Testplatz",
+          "desc": "Rechenzentrum und PC-Shop in der neuen Stadt Bayhaven, PC-Testplatz mit Benchmarks und 26 Spielen, alle Bauteile neu und spürbar mehr FPS."
+        },
         {
           "tag": "neu",
           "version": "v3.10.0",
