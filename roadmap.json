@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "columns": [
     {
       "id": "planned",
@@ -40,6 +40,12 @@
       "id": "done",
       "title": "Fertig",
       "items": [
+        {
+          "tag": "neu",
+          "version": "v3.12.0",
+          "title": "Leistung & Feinschliff",
+          "desc": "Großes Leistungs-Update: flüssigere Hallen und Stadt, weniger Ruckler, sparsames Co-op, Low-End-Profil und Steam Deck, dazu getrennte Konten für Rechenzentrum und PC-Shop."
+        },
         {
           "tag": "neu",
           "version": "v3.11.0",
