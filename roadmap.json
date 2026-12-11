@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "columns": [
     {
       "id": "planned",
@@ -40,6 +40,12 @@
       "id": "done",
       "title": "Fertig",
       "items": [
+        {
+          "tag": "neu",
+          "version": "v3.13.0",
+          "title": "Komfort & Co-op",
+          "desc": "Komfort für alle: Tutorial mit Lernwelt, Controller, Barrierefreiheit, Grundriss mit Wärmebild, Mods; im Co-op Rollen, Aufgabenliste, Sprache und Funk sowie ein Fotomodus."
+        },
         {
           "tag": "neu",
           "version": "v3.12.0",
