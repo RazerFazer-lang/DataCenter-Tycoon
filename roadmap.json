@@ -42,6 +42,12 @@
       "items": [
         {
           "tag": "neu",
+          "version": "v3.14.0",
+          "title": "Rechenzentrum-Ausbau",
+          "desc": "Rechenzentrum-Ausbau: Anbau mit USV- und Sicherheitsraum, Gaslöschung, Zugang, Kameras, VMs, RAID, GPU-Aufträge, Edge-Standorte und Tier IV."
+        },
+        {
+          "tag": "neu",
           "version": "v3.13.0",
           "title": "Komfort & Co-op",
           "desc": "Komfort für alle: Tutorial mit Lernwelt, Controller, Barrierefreiheit, Grundriss mit Wärmebild, Mods; im Co-op Rollen, Aufgabenliste, Sprache und Funk sowie ein Fotomodus."
