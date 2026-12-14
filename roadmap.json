@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "columns": [
     {
       "id": "planned",
@@ -40,6 +40,12 @@
       "id": "done",
       "title": "Fertig",
       "items": [
+        {
+          "tag": "neu",
+          "version": "v3.15.0",
+          "title": "Stadt mit Bus & U-Bahn",
+          "desc": "Stadt mit Bus & U-Bahn: Linienbusse, U1, echte Gebäude, Parks, Wetter und echte PC-Hintergründe."
+        },
         {
           "tag": "neu",
           "version": "v3.14.0",
