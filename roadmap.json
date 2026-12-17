@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-17",
   "columns": [
     {
       "id": "planned",
@@ -40,6 +40,12 @@
       "id": "done",
       "title": "Fertig",
       "items": [
+        {
+          "tag": "neu",
+          "version": "v3.16.0",
+          "title": "Spielhalle & Aufräumen",
+          "desc": "Spielhalle & Aufräumen: eigene Spielhalle hinter der Garage, PC-Shop vorerst raus, Godot 4.8."
+        },
         {
           "tag": "neu",
           "version": "v3.15.0",
