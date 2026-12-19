@@ -42,6 +42,12 @@
       "items": [
         {
           "tag": "neu",
+          "version": "v3.18.0",
+          "title": "Freischaltung mit Zugangscode",
+          "desc": "Freischaltung mit persönlichem Zugangscode und PC-Bindung, Online-Prüfung bei jedem Start."
+        },
+        {
+          "tag": "neu",
           "version": "v3.17.0",
           "title": "Dateischutz",
           "desc": "Dateischutz: Programmcode und Grafiken verschlüsselt, der Code verschleiert."
