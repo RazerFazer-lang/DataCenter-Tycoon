@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "columns": [
     {
       "id": "planned",
@@ -40,6 +40,12 @@
       "id": "done",
       "title": "Fertig",
       "items": [
+        {
+          "tag": "neu",
+          "version": "v3.17.0",
+          "title": "Dateischutz",
+          "desc": "Dateischutz: Programmcode und Grafiken verschlüsselt, der Code verschleiert."
+        },
         {
           "tag": "neu",
           "version": "v3.16.0",
