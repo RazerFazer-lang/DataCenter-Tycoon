@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "columns": [
     {
       "id": "planned",
@@ -40,6 +40,12 @@
       "id": "done",
       "title": "Fertig",
       "items": [
+        {
+          "tag": "neu",
+          "version": "v3.20.0",
+          "title": "Freischaltung mit Zugangscode",
+          "desc": "Freischaltung mit persönlichem Zugangscode und PC-Bindung, laufende Online-Prüfung."
+        },
         {
           "tag": "neu",
           "version": "v3.18.0",
