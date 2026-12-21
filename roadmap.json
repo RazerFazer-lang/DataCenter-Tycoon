@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "columns": [
     {
       "id": "planned",
@@ -40,6 +40,12 @@
       "id": "done",
       "title": "Fertig",
       "items": [
+        {
+          "tag": "neu",
+          "version": "v3.21.0",
+          "title": "Winterzauber",
+          "desc": "Weihnachtsstart, Schneebälle und Schneemänner, geführter Einstieg am PC, faire Vermietung und weniger Speicherverbrauch."
+        },
         {
           "tag": "neu",
           "version": "v3.20.0",
